@@ -23,4 +23,13 @@ urlpatterns = [
     path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
     path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
     path('api/accounts/', include('accounts.urls')),
+    path('api/services/', include('services.urls')),
+    path('api/bookings/', include('bookings.urls')),
 ]
+# urlpatterns = [
+#     path('admin/', admin.site.urls),
+#     path('api/auth/', include('rest_framework_simplejwt.urls')),
+#     path('api/accounts/', include('accounts.urls')),
+#     path('api/services/', include('services.urls')),
+#     path('api/bookings/', include('bookings.urls')),
+# ]
